@@ -1,0 +1,9 @@
+-Contraseñas seguras y autenticación
+
+-Ocultar los datos sensibles 
+
+-Control de acceso con roles
+
+-Validar y limpiar los datos de entrada
+
+-Anonimato en los reportes

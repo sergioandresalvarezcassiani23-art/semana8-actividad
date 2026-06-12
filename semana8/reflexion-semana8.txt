@@ -1,0 +1,7 @@
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas que usan comunidades o procesos participativos?
+
+Es importante y fundamental ya que brinda seguridad y confianza a los usuarios o a una comunidad entera, ya que sin protección estas
+muy vulnerable a bromistas y gente que solo quiere dañar el trabajo de los demas. Al proteger el sistema, aseguramos que la identidad de cada vecino se mantenga totalmente censurada cuando se hagan denuncias pesadas en la cuadra 
+Esto causa a que todo el barrio participe activamente y sin miedo, porque saben que sus datos personales reales están guardados bajo llave en el servidor 
+Además, un código bien protegido evita que usuarios malintencionados causen virus por los formularios y dañen el servidor, lo que nos dejaría incomunicados 
+Con todo esto activo, la red puede operar con verdadera transparencia y concentrarse en buscar soluciones efectivas para los problemas del sector.

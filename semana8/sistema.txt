@@ -1,0 +1,11 @@
+Información de comandos del sistema:
+
+- uname -a: Muestra datos del sistema operativo version, procesador y nucleo. Este comando es de Linux por lo que en windows no funciona
+
+- whoami: Muestra el nombre del usuario activo en la terminal
+
+¿Por qué es útil conocer esto en un servidor?
+
+- Compatibilidad: Sirve para saber la versión exacta del sistema antes de instalar programas o librerías de Node y evitar errores
+
+- Seguridad: Permite verificar los permisos antes de correr comandos riesgosos o que no conocemos, es mejor verificar ya que pueden borrar o dañar archivos del servidor.
